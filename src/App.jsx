@@ -1,4 +1,3 @@
-import React from "react";
 import "./App.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Layout from "./Layout/Layout";
@@ -6,7 +5,6 @@ import Homepage from "./pages/Homepage";
 import Aboutpage from "./pages/Aboutpage";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
-import LogoutModal from "./components/LogoutModal";
 import ProtectedRoute from "./pages/ProtectedRoute";
 import TodoDetailPage from "./pages/TodoDetailPage";
 import AllTodospage from "./pages/AllTodospage";
